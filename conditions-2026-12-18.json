@@ -1,0 +1,4 @@
+{
+  "zh": "晚间多波段测试使用 10 cm 玻璃钢天线，位于城市高楼 10 层。电台使用内置电池，USB 连接电脑。22:16 起的扫描遇到缺测或 −54 dB 时追加四次采样，CSV 取有效值中位数，同名 JSON 保留复测值。JSON 中的带宽为切换模式初期的读数，可能滞后。",
+  "en": "The evening multiband run used a 10 cm fiberglass antenna on the 10th floor of an urban high-rise. The radio ran on its internal battery with USB connected to a computer. From 22:16, missing or −54 dB readings triggered four extra samples. CSV files use the median of valid readings. Matching JSON files retain the retries. Initial bandwidth readings in JSON may lag a mode change."
+}

@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-20T17:15:00.652057+08:00",
+  "frequency_hz": 36000000,
+  "mode": "USB",
+  "device": "麦克风 (Steam Streaming Microphone) · default",
+  "threshold_db_s9": -25,
+  "peak_db_s9": -22.0,
+  "sample_rate": 48000,
+  "channels": 1,
+  "duration_s": 4.56
+}
